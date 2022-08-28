@@ -1,0 +1,24 @@
+You can download sounds directly from the web and add them to you soundboard. The following methods are supported.
+
+## YouTube
+You can download sounds directly from [YouTube](https://www.youtube.com/). Just insert the link to a video to add the audio of the video to your soundboard. Here is an example with [this video](https://www.youtube.com/watch?v=8Ejk0q42hQQ&ab_channel=Zame).
+
+[TODO: Add screenshot]
+
+You can also download entire playlists. Insert a video within a playlist, like [this one](https://www.youtube.com/watch?v=yQ-Ut5ZLXmM&list=PLGPuPeh0Qf18ZqIsB3qEv9K2z9qrnYOy4&ab_channel=Zame), to download all sounds or to select specific videos in the playlist to download.
+
+[TODO: Add screenshot]
+
+## Zophar's Domain
+The music section of [Zophar's Domain](https://www.zophar.net/music) provides an extensive collection of retro video game soundtracks. You can download entire soundtracks by inserting the link to the page of a game. Here an example with the soundtrack of [Super Smash Bros. Brawl](https://www.zophar.net/music/nintendo-wii/super-smash-bros-brawl):
+
+[TODO: Add screenshot]
+
+## Plain Audio files
+Additionally, you can download any audio file from the web. You can recognize audio files by the media player of the browser, for example on [this link](https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/107%20-%20Battle%21%20Cheren%20%26%20Belle.mp3).
+
+[TODO: Add screenshot]
+
+---
+
+If you know of a provider that would fit well on this list, you can leave your feedback in our [online form](https://docs.google.com/forms/d/1vMflgDrezyFZUmAncDz-JL25rzhWLfhdmTZBnAdaNJQ).
