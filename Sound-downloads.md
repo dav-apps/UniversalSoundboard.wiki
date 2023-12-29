@@ -14,6 +14,11 @@ The music section of [Zophar's Domain](https://www.zophar.net/music) provides an
 
 ![Playlist download from Zophar's Domain](https://user-images.githubusercontent.com/16546287/187085249-149a8b79-2d89-4939-ae4b-37b3a06aff70.png)
 
+## Myinstants
+Found a sound you like on [myinstants.com](https://www.myinstants.com/)? Add it directly to your soundboard by using the link to a sound on the site. Here an example with [this](https://www.myinstants.com/en/instant/20th-century-fox/) sound:
+
+![Sound download from myinstants.com](https://github.com/dav-apps/UniversalSoundboard/assets/16546287/7b81b2d7-3d15-4a47-a61f-6b443ae58da0)
+
 ## Plain audio files
 Additionally, you can download any audio file from the web. You can recognize audio files by the media player of the browser, for example on [this link](https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/107%20-%20Battle%21%20Cheren%20%26%20Belle.mp3).
 
